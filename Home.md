@@ -1,1 +1,1 @@
-Welcome to the writing-portfolio wiki!
+Thank you for coming by! Attached are three different pages that I've created to display different types of my writing: a bread recipe, a technical writing for an API I've used and lastly a how-to guide on creating reports in ServiceNow.
