@@ -57,7 +57,12 @@ Two reports down and one more to go! In order to build our final report to showc
 ### Dashboard styling
 You've just now completed your three reports and they are all just stacked on top of each other! Not so attractive, right? Well thankfully ServiceNow has full design capabilities with dashboards so you can style it however you like. Since this is mostly personal preference I'll only provide some basic guidance here - feel free to stray from my path as often as you wish.
 
-First things first let's get some color on the background - on the top right there's three icons with the furthest right one being three lines stacked, click that and inside there's an option for "Dashboard Background" and input a color of your choice (ex: #a5a5a5 for a grey background).
+1. First things first let's get some color on the background - on the top right there's three icons with the furthest right one being three lines stacked, click that and inside there's an option for "Dashboard Background" and input a color of your choice (ex: #a5a5a5 for a grey background).
+1. Now to make things easy, still within there's a "Apply Quick Layout" option and we are going to click the top left one to just stack all of our reports into a single row.
+1. Hovering over the top of each report, click on the gear cog icon second from the right of the five available to edit the widget itself.
+1. Now let's set a color for the top banner of the report (ex: #375292 for dark blue) and a title color (ex: #ffffff for white).
+
+Congratulations! You've successfully built a dashboard, three reports to showcase data for previous day in 3 different formats, and then styled the dashboard to be more visually appealing! While this is a rather easy step you've now opened the door to many possibilities of report building and dashboard styling! More complicated things like filters, nested reports with multiple table sources, instant report recalculation based on real-time data are just some possibilities down the road.
 
 ##
 <a name="myfootnote1">1</a>: https://www.servicenow.com/now-platform.html [↩](#back1)
