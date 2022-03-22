@@ -1,8 +1,8 @@
 A while back my wife decided to begin a new diet that required her to take a closer look at her consumption and in doing so she recognized that she was lacking in quite a few different areas - one being her breakfast and the types of carbs she was eating. Normally my bread making ventures are more gluttonous than anything else, opting for cheesy Jalapeño bread or an excessively olive-filled focaccia. In listening to my wife, my response was to try making her a loaf (easier to slice and weigh than a boule) that is whole wheat with a ton of seeds so she can make sure she's hitting all the things she needed to hit.
 
-The recipe is similar to my normal sourdough recipe, and I'll break it all down real quick: get levain<sup name="back1">[1](#myfootnote1)</sup> going, begin autolyse<sup name="back2">[2](#myfootnote2)</sup> and soak some seeds, combine levain and autolyse, and then it's full-on bread making time. Let's take a look at all the ingredients we will need, and then I'll break down everything into steps.
+The recipe is similar to my normal sourdough recipe, and I'll break it all down real quick: get levain<sup name="back1">[1](#myfootnote1)</sup> going, begin autolyse<sup name="back2">[2](#myfootnote2)</sup> and soak some seeds<sup name="back3">[3](#myfootnote3)</sup>, combine levain and autolyse, and then it's full-on bread making time. Let's take a look at all the ingredients we will need, and then I'll break down everything into steps.
 ## Ingredients
-### Seed Soak<sup name="back3">[3](#myfootnote3)</sup>
+### Seed Soak
 * 40g sunflower seeds
 * 40g hemp seeds
 * 25g pumpkin seeds
