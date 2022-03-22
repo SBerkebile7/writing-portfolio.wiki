@@ -44,12 +44,12 @@ The recipe is similar to my normal sourdough recipe, and I'll break it all down 
 
 <a name="myfootnote3">3</a>: Seed soaks are done in advance since seeds will soak up copious amounts of moisture from our dough, which can in turn make it more dry resulting in a poor bake. Moisture is required to ensure that the dough can rise and isn't tough.[↩](#back3)
 
-<a name="myfootnote4">4</a>: Sourdough starters are the basic building block of every sourdough loaf since we aren't using any sort of rising agent such as yeast. A starter is built with two simple ingredients: equal parts flour and water. By allowing these two items to meld over time, you build good bacteria [↩](#back4)
+<a name="myfootnote4">4</a>: Sourdough starters are the basic building block of every sourdough loaf since we aren't using any sort of rising agent such as yeast. A starter is built with two simple ingredients: equal parts flour and water. By allowing these two items to meld over time, you build good bacteria as the starter is fermenting and releasing gasses so you'll notice your starter will "rise" and "fall" as bubbles are created and deflated.[↩](#back4)
 
-<a name="myfootnote5">5</a>: Proofers[↩](#back5)
+<a name="myfootnote5">5</a>: Proofers are a basic tool used to control temperature in a loaf as it rests. A good example is the [Brød & Taylor Folding Proofer](https://brodandtaylor.com/products/folding-proofer-slow-cooker)[↩](#back5)
 
-<a name="myfootnote6">6</a>: Slap and folds, and rubaud is[↩](#back6)
+<a name="myfootnote6">6</a>: Slap and folds, and rubaud are folding techniques used for sourdough as the dough is normally too wet to handle with ease. By utilizing these techniques you build gluten strength, allowing the loaf to retain shape as it bakes rather than turning into a puddle.[↩](#back6)
 
-<a name="myfootnote7">7</a>: Coil folds[↩](#back7)
+<a name="myfootnote7">7</a>: Coil folds similar to the folds listed above, this is another technique used to build dough strength.[↩](#back7)
 
-<a name="myfootnote8">8</a>: Bannetons[↩](#back8)
+<a name="myfootnote8">8</a>: Bannetons are a type of wicker bowl that are used for baking bread as they are very breathable meaning the dough can begin building a "skin" on the outside which will help it hold shape.[↩](#back8)
