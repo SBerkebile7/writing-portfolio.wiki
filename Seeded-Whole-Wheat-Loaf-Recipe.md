@@ -36,7 +36,7 @@ The recipe is similar to my normal sourdough recipe, and I'll break it all down 
 13. The baking time is an approximation, but I aim for around 45 minutes to get a good bake. You should be watching the bread at the 35 minute mark to see if it is browning adequately, and if necessary check the temperature using either a thermometer or by pulling the bread out and tapping on the bottom of the loaf. It should sound hollow if it is cooked through.
 14. Once the bread is done, allow to rest for at least 1 hour, but preferably more. I will usually wait to cut into the loaf of bread either that afternoon/evening or even the following day!
 
-## FAQ
+## 
 
 <a name="myfootnote1">1</a>: A levain is something you'll create using your sourdough starter by essentially creating a larger starter. The purpose of a levain is to create a controlled starter you'll use all of for your bread by choosing exactly when to start it so it can be used at it's peak activity.[↩](#back1)
 
