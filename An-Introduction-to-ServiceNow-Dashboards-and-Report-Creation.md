@@ -1,5 +1,5 @@
 # ServiceNow Reports
-ServiceNow is a platform for working multiple types of IT-centric workflows, from the creation of incident/problem tickets, to on-call databases and dashboard reporting<sup name="back1">[1](#myfootnote1)</sup>. While initially flush with capabilities, the tools provided allow for the narrowing the lenses placed upon users through the use of report dashboards. While this product is readily available, it's uses are for companies looking to expand their IT capabilities, and to allow easier integration of departments within a single tool.
+ServiceNow is a platform for working multiple types of IT-centric workflows, from the creation of incident/problem tickets, to on-call databases and dashboard reporting<sup name="back1">[1](#myfootnote1)</sup>. While initially flush with capabilities, the tools provided allow for the narrowing the lenses placed upon users through the use of report dashboards. While this product is readily available, its uses are for companies looking to expand their IT capabilities, and to allow easier integration of departments within a single tool.
 
 ## Table of Contents
 
@@ -12,14 +12,26 @@ ServiceNow is a platform for working multiple types of IT-centric workflows, fro
 
 ## Reports
 ### Benefits
-First and foremost, why should you care about reports on this platform? How can they benefit your team? Well, the best benefit of the reports is as mentioned earlier, the narrowing of the "lens". When tickets are placed into ServiceNow it's a lot of raw data placed into said tickets. This encompasses descriptions, services, locations, assignment groups, etc. - and this can be way too much to get a clear scope. What if your team is making a deployment and you needed to see how often tickets come in for your new system? Or to get a gauge on where your tickets are generally being placed from? This takes us to the next steps of creating said dashboard with some nested reports.
+Why should you care about reports on this platform? How can they benefit your team? Well, the best benefit of the reports is as mentioned earlier, the narrowing of the "lens". When tickets are placed into ServiceNow it's a lot of raw data placed into said tickets. This encompasses descriptions, services, locations, assignment groups, etc. - and this can be way too much to get a clear scope. What if your team is making a deployment and you need to see how often tickets come in for your new system? Or to gauge where your tickets are generally being placed from? This takes us to the next steps of creating said dashboard with some nested reports.
 
 ### Creation
-* The first steps needed to be taken to create a dashboard is very straightforward → go to the dashboard home page and click the "New" button to begin developing your dashboard.
-* Once you've gotten to the next page it's time to name the dashboard! This can easily be changed later, so just make a placeholder one for now - in my case I'd go with something simple like "Spencer's Dashboard".
-* We've now entered the realm of creation, and a very blank screen! So it's time to begin deciding upon the "what" for the build: what are we building? What are we trying to display? What is the intended outcome of our dashboard? For the sake of time, let's say the "what" is a basic display on ticket items from the previous day so some things we can do is:
+1. The first steps to create a dashboard is very straightforward → go to the dashboard home page and click the "New" button to begin developing your dashboard.
+2. Once you've gotten to the next page it's time to name the dashboard! This can easily be changed later, so just make a placeholder one for now - in my case I'd go with something simple like "Spencer's Dashboard".
+3. We've now entered the realm of creation, and a very blank screen! So it's time to begin deciding upon the "what" for the build. Ask:
+
+    * What are we building?
+
+    * What are we trying to display? 
+
+    * What is the intended outcome of our dashboard?
+
+
+   For the sake of time, let's say the "what" is a basic display on ticket items from the previous day so some things we can do is:
+
     * Show all previous day ticket totals
+
     * Show previous day tickets by service used
+
     * Show previous day tickets based on location of submitter
 
 While there are obviously a slew of other things we could build upon, these three items will be sufficient for now.
@@ -34,7 +46,7 @@ To begin let's first build out our very first report: showing all previous day t
 1. Now we've got to select the report we want, since we are just looking for a single aggregate number if we scroll down slightly we should see a "Single Score" option, click this to choose it and then click "Next" again to move to the next step.
 1. We don't need to change anything within the Configure or Style tabs, but we are looking to modify the conditions (there will be a filter icon or you can click where it says "Edit Condition"). Modifying the conditions will allow us to hone in on the exact numbers we want, and with this being a rather simple report we only need to add one condition.
 1. From the dropdown of options we must choose three things going from left to right: Opened, On, Today. When you select the first box as "Opened" the second will auto-populate with "On", the third must be manually selected.
-1. Once you've finished this on the top-right click "Run", and if the report runs as you've anticipated then click on "Save" to have to finished and added to your dashboard.
+1. Once you've finished this, on the top-right click "Run", and if the report runs as you've anticipated then click on "Save" to have to finished and added to your dashboard.
 
 ### Second Report
 Up next is building the next report to show previous day tickets by service used! Similar to the first report, follow steps 1-4 to get the report up and running, and into the editing portion of it.
